@@ -1,0 +1,3 @@
+# Optional dependencies for enhanced testing experience
+pytest>=7.0.0
+coverage>=6.0.0
